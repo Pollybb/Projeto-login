@@ -1,0 +1,142 @@
+        /*PAGINA FORMULARIO*/
+        
+        body{
+            background-image:linear-gradient(90deg, rgb(16, 0, 241), rgb(205, 39, 255));
+            font-family: Arial, Helvetica, sans-serif;
+            place-items: center;
+            justify-content: center;
+            text-align: center;
+            display: grid;
+            
+        }
+
+        .voltar{
+            text-decoration: none;
+            text-align: left;
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 25px;
+            color: rgb(43, 189, 226);
+        }
+
+        .container{
+            display: grid;
+            place-items: center;
+            background-color: rgba(11, 1, 70, 0.534);
+            padding: 14px;
+            border-radius: 25px;
+            color: white;
+            width: 90%;
+            margin-top: 25%;
+            height: 90%;
+        } 
+
+        fieldset{
+            border: 3px solid rgb(183, 94, 255);
+            padding: 15px; 
+        }
+
+        legend{
+            border: 1px solid rgb(183, 94, 255);
+            padding: 10px;
+            text-align: center;
+            background-color: rgb(183, 94, 255);
+            border-radius: 5px;   
+        }
+
+        .container-box{
+            padding-bottom: 22px;
+            position: relative;
+        }
+
+        .input-space{
+            width: 250px;
+            background: none;
+            border: none;
+            border-bottom: 1px solid white;
+            outline: none;
+            color: white;
+            font-size: 15px;
+        }
+
+        .label-input{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            pointer-events: none;
+            transition: .5s;
+        }
+
+        .input-space:focus ~ .label-input, 
+        .input-space:valid ~ .label-input{
+            top: -15px;
+            font-size: 13px;
+            color: rgb(183, 94, 255);
+        }
+
+        p{
+            text-align: left;
+        }
+
+        ol,ul{
+            text-align: left;
+            padding: 0px;
+        }
+
+        ol{
+            margin-bottom: 20px;
+        }
+
+        .container-box-date{
+            text-align: left;
+            font-size: 15px;
+            padding-bottom: 15px;
+        }
+        
+        .label-input-date{
+            text-align: left;
+        }
+
+        .input-space-date{
+            border: none;
+            padding: 8px;
+            border-radius: 10px;
+            width: 90px;
+
+        }
+
+        #submit{
+            background-image:linear-gradient(90deg, rgb(129, 120, 255), rgb(217, 113, 248));
+            width: 60%;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        #submit:hover{
+            background-image:linear-gradient(90deg, rgb(103, 92, 250), rgb(213, 87, 252));
+        }
+
+        #update{
+            background-image:linear-gradient(90deg, rgb(129, 120, 255), rgb(217, 113, 248));
+            width: 60%;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        #update:hover{
+            background-image:linear-gradient(90deg, rgb(103, 92, 250), rgb(213, 87, 252));
+        }
+
+
+        /*PAGINA HOME*/
+
+
+

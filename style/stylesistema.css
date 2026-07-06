@@ -1,0 +1,71 @@
+    body{
+            background-image:linear-gradient(90deg, rgb(16, 0, 241), rgb(205, 39, 255));
+            font-family: Arial, Helvetica, sans-serif;
+            place-items: center;
+            justify-content: center;
+            text-align: center;
+            display: grid;    
+        }
+
+    .cabecalho{
+            background-image:linear-gradient(90deg, rgb(16, 0, 241), rgb(205, 39, 255));
+            width: 100%;
+            position: absolute;
+            top: 0px;
+        }
+
+    a{
+        text-decoration: none;  
+        color: rgb(66, 8, 8);
+        place-items: center;
+        padding: 28%;
+    }
+
+    .b-sair-espaço{
+            display: flex;
+            float: right;    
+            border: 3px solid rgb(196, 30, 30);
+            border-radius: 10px;
+            width: 60px;
+            height: 40px;
+            place-items: center;
+            background-color: rgba(233, 54, 41, 0.938);          
+        }
+
+    .b-sair-espaço:hover{
+            display: flex;
+            float: right;    
+            border: 3px solid rgb(235, 35, 35);
+            border-radius: 10px;
+            width: 60px;
+            height: 40px;
+            place-items: center;
+            background-color: rgba(247, 74, 62, 0.938);          
+        }
+
+    .logo{
+            text-align: left;
+            margin: 0px;
+            margin-top: 5px;
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 23px;
+            color: rgb(255, 255, 255);
+            background-color: rgb(61, 102, 214);
+            width: 100px;
+        }
+
+
+    .txtarea{
+        padding-top: 150px ;
+        padding-bottom: 100px;
+    }
+
+    #box-search{
+        width: 45%;
+        display: flex;
+        justify-content: center;
+        gap: 0.4%;
+    }
+
+    
